@@ -1,0 +1,5 @@
+body {
+    height: 100vh;
+    background-color: #FFCDD2;
+    background: linear-gradient(135deg, #FFCDD2, #D1C4E9) no-repeat fixed;
+}
